@@ -1,0 +1,44 @@
+# UNGDOMS Öppenvård System
+
+Svensk vårdadministrativ webbapplikation för öppenvård med komplett arbetsgång från vårdplan till rapportering.
+
+## Funktioner
+
+- **Säker inloggning** - Admin/personal med rollbaserad åtkomst
+- **Personalhantering** - Hantera vårdpersonal och deras klienter  
+- **5-stegs vårdflöde:**
+  1. Vårdplan - Skapas för klient
+  2. GFP (Genomförandeplan) - Aktiveras automatiskt
+  3. Veckodokumentation - Vecka 33-52
+  4. Månadsrapporter - Månadsvis uppföljning
+  5. Vimsa-tider - Tidrapportering
+
+## Teknisk Stack
+
+- **Frontend:** React 18 + TypeScript + Tailwind CSS
+- **Backend:** Node.js + Express + TypeScript
+- **Databas:** PostgreSQL (Neon Database)
+- **ORM:** Drizzle ORM (type-safe)
+
+## Installation
+
+1. Klona repositoriet
+2. Installera dependencies: `npm install`
+3. Sätt miljövariabler (se .env.example)
+4. Initiera databas: `node create-database-tables.js`
+5. Skapa admin: `node init-admin-user.js`
+6. Starta: `npm run dev`
+
+## Inloggning
+
+- **Användarnamn:** admin
+- **Lösenord:** admin123
+
+## Dokumentation
+
+- `TEKNISK-DOKUMENTATION.md` - Komplett teknisk specifikation
+- `EXPORTERA-TILL-ANNAN-PLATFORM.md` - Migration guide
+
+## Support
+
+För teknisk support eller migration till annan plattform, se bifogad dokumentation.
